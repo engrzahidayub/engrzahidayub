@@ -40,4 +40,4 @@ To grow as a DevOps Engineer by building reliable, automated, and scalable infra
 ### 📫 Connect With Me
 
 - GitHub: https://github.com/engrzahidayub
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: https://www.linkedin.com/in/muhammadzahidayyub 
