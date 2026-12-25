@@ -10,9 +10,9 @@ I'm developing practical skills in DevOps, cloud infrastructure, and automation 
 - Linux Administration
 - Git & GitHub
 - Terraform (Infrastructure as Code)
-- AWS Cloud (Learning)
-- Docker (Learning)
-- CI/CD (Learning)
+- AWS Cloud 
+- Docker 
+- CI/CD 
 - Jenkins
 
 ### 🚀 Current Learning Goals
